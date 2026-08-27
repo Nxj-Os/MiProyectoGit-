@@ -3,3 +3,4 @@
 •	Edad: 20años
 •	Ciudad: Lima - Ate
 •	Hobbies: Leer, programar, jugar fútbol
+Signo zodiacal: Libra
